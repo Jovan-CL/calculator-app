@@ -39,7 +39,8 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
-.numpad {
+.numpad,
+.operator-button {
   width: 100px;
   height: 100px;
 }
